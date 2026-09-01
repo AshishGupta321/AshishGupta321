@@ -36,7 +36,7 @@ I'm interested in **AI/ML, LLM applications and Software Development**, with han
 | 🔎 [Fake Profile Detection](https://github.com/AshishGupta321/fake-profile-detector) | ML-based system to detect potentially fake social media profiles using behavioral and profile-based analysis. | Python, Scikit-learn, Pandas, NumPy, Flask, Streamlit |
 | ⚡ [Parallel Merge Sort & GPU FFT](https://github.com/AshishGupta321/IBP-MiniProject) | Compares sequential, parallel and GPU-based approaches for Merge Sort and 2D FFT performance. | Python, NumPy, Multiprocessing, CUDA, CuPy |
 | 💊 [GuptaCare Pharmacy](https://github.com/AshishGupta321/guptacare-pharmacy-website) | Full-stack pharmacy application with medicine browsing, cart management, checkout and doctor appointments. | HTML, CSS, JavaScript, PHP |
-
+| 🚕 [CabGrid](https://github.com/Aryamann687/FlashHack-CabGrid) | A group project focused on real-time cab dispatch simulation using graph algorithms, route traversal, and dispatch strategies. | Python, BFS, DFS, Graphs, JavaScript, HTML, CSS |
 ---
 
 # 💼 Internship Experience
