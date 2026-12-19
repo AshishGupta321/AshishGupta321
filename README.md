@@ -29,6 +29,10 @@ I'm interested in **AI/ML, LLM applications and Software Development**, with han
 
 ---
 
+🌐 **Portfolio:** [ag-portfolio-3.emergent.host](https://ag-portfolio-3.emergent.host/?v=2)
+
+💼 **LinkedIn:** [Ashish Gupta](https://www.linkedin.com/in/ashish-gupta-6a84b2349/)
+
 # 🚀 Featured Projects
 
 | Project | What it does | Tech Stack |
