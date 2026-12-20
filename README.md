@@ -1,10 +1,12 @@
 <p align="center">
-  <img src="banner.svg" width="100%" alt="Ashish Gupta - AI/ML Engineer in the making, Full-Stack and Backend Developer" />
+  <img src="https://raw.githubusercontent.com/AshishGupta321/AshishGupta321/main/banner.svg" width="100%" alt="Ashish Gupta - AI/ML and Full-Stack Developer" />
 </p>
+
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1200&color=58A6FF&center=true&vCenter=true&width=720&height=40&lines=Building+AI-powered+applications;Multi-Agent+Systems%2C+RAG+and+LLM+Apps;Full-Stack+MERN+and+FastAPI+Developer;CSE+at+DSCE+%7C+CGPA+9.4%2F10" alt="Typing SVG" />
 </p>
+
 
 <p align="center">
   <img src="https://img.shields.io/badge/CGPA%20%28up%20to%20Sem%20IV%29-9.4%20%2F%2010-58A6FF?style=flat-square&logo=googlescholar&logoColor=white" alt="CGPA 9.4/10 up to Semester IV" />
@@ -203,5 +205,5 @@ I'm open to **Software Developer / AI-ML internship and entry-level opportunitie
 📧 [ashishgupta09106@gmail.com](mailto:ashishgupta09106@gmail.com) &nbsp;|&nbsp; 💼 [LinkedIn](https://www.linkedin.com/in/ashish-gupta-6a84b2349/) &nbsp;|&nbsp; 🌐 [Portfolio](https://ag-portfolio-3.emergent.host/)
 
 <p align="center">
-  <img src="footer.svg" width="100%" alt="Building, Learning, Improving" />
+  <img src="https://raw.githubusercontent.com/AshishGupta321/AshishGupta321/main/footer.svg" width="100%" alt="Building, Learning, Improving" />
 </p>
