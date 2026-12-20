@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/AshishGupta321/AshishGupta321/main/banner.svg" width="100%" alt="Ashish Gupta - AI/ML and Full-Stack Developer" />
+  <img src="https://raw.githubusercontent.com/AshishGupta321/AshishGupta321/main/banner.svg?v=2" width="100%" alt="Ashish Gupta - AI/ML and Full-Stack Developer" />
 </p>
 
 <p align="center">
@@ -203,5 +203,5 @@ I'm open to **Software Developer / AI-ML internship and entry-level opportunitie
 📧 [ashishgupta09106@gmail.com](mailto:ashishgupta09106@gmail.com) &nbsp;|&nbsp; 💼 [LinkedIn](https://www.linkedin.com/in/ashish-gupta-6a84b2349/) &nbsp;|&nbsp; 🌐 [Portfolio](https://ag-portfolio-3.emergent.host/)
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/AshishGupta321/AshishGupta321/main/footer.svg" width="100%" alt="Building, Learning, Improving" />
+  <img src="https://raw.githubusercontent.com/AshishGupta321/AshishGupta321/main/footer.svg?v=2" width="100%" alt="Building, Learning, Improving" />
 </p>
