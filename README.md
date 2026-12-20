@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" width="100%" alt="Ashish Gupta - AI/ML Engineer in the making, Full-Stack and Backend Developer" />
+<img src="banner.svg" width="100%" alt="Ashish Gupta - AI/ML Engineer in the making, Full-Stack and Backend Developer" />
 
 <br>
 
@@ -264,6 +264,6 @@ I'm open to **Software Developer / AI-ML internship and entry-level opportunitie
 
 <div align="center">
 
-<img src="assets/footer.svg" width="100%" alt="Building, Learning, Improving" />
+<img src="footer.svg" width="100%" alt="Building, Learning, Improving" />
 
 </div>
