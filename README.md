@@ -1,14 +1,16 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,45:1E3A8A,100:58A6FF&height=230&section=header&text=ASHISH%20GUPTA&fontSize=58&fontColor=ffffff&fontAlignY=38&desc=AI%2FML%20Engineer%20in%20the%20making%20%7C%20Full-Stack%20%26%20Backend%20Developer&descSize=20&descAlignY=60&animation=fadeIn" width="100%" alt="Ashish Gupta" />
+<img src="assets/banner.svg" width="100%" alt="Ashish Gupta - AI/ML Engineer in the making, Full-Stack and Backend Developer" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1200&color=58A6FF&center=true&vCenter=true&width=720&height=40&lines=Building+AI-powered+applications;Multi-Agent+Systems%2C+RAG+%26+LLM+Apps;Full-Stack+MERN+%26+FastAPI+Developer;CSE+%40+DSCE+%7C+CGPA+9.4" alt="Typing SVG" />
+<br>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1200&color=58A6FF&center=true&vCenter=true&width=720&height=40&lines=Building+AI-powered+applications;Multi-Agent+Systems%2C+RAG+and+LLM+Apps;Full-Stack+MERN+and+FastAPI+Developer;CSE+at+DSCE+%7C+CGPA+9.4" alt="Typing SVG" />
 
 <br>
 
 ![CGPA](https://img.shields.io/badge/CGPA-9.4-58A6FF?style=for-the-badge&logo=googlescholar&logoColor=white)
-![Intern](https://img.shields.io/badge/Engineering%20Intern-Riskcovry-1E3A8A?style=for-the-badge&logo=briefcase&logoColor=white)
-![HackOasis](https://img.shields.io/badge/HackOasis%20v2-Finalist-6A5ACD?style=for-the-badge&logo=trophy&logoColor=white)
+![Intern](https://img.shields.io/badge/Engineering%20Intern-Riskcovry-1E3A8A?style=for-the-badge)
+![HackOasis](https://img.shields.io/badge/HackOasis%20v2-Finalist-6A5ACD?style=for-the-badge)
 ![Status](https://img.shields.io/badge/Open%20to-Internships%20%26%20Roles-2EA043?style=for-the-badge)
 
 <br>
@@ -32,12 +34,15 @@
 
 ## 👨‍💻 About Me
 
-🎓 B.E. Computer Science & Engineering @ **Dayananda Sagar College of Engineering**, Bengaluru  
-📊 CGPA: **9.4**  
-💼 Engineering Intern @ **Riskcovry** — built a multi-agent AI assistant and insurance rate automation  
-🏆 **HackOasis v2 Finalist**
+I build **AI-powered applications, full-stack products and backend systems**, from LLM agents with RAG to MERN and FastAPI apps and GPU/parallel computing.
 
-I build **AI-powered applications, full-stack products and backend systems**. My work spans LLM agents with RAG, MERN and FastAPI applications, and performance-focused computing (GPU/parallel).
+<table>
+<tr><td>🎓 <b>Education</b></td><td>B.E. Computer Science & Engineering @ <b>Dayananda Sagar College of Engineering</b>, Bengaluru &nbsp;|&nbsp; CGPA <b>9.4</b></td></tr>
+<tr><td>💼 <b>Experience</b></td><td>Engineering Intern @ <b>Riskcovry</b> (Jul – Aug 2026): multi-agent AI assistant and insurance rate automation</td></tr>
+<tr><td>🏆 <b>Achievement</b></td><td>HackOasis v2 Finalist</td></tr>
+<tr><td>🎯 <b>Focus</b></td><td>LLM agents, RAG, full-stack web apps, backend APIs</td></tr>
+<tr><td>🔭 <b>Working on</b></td><td>LLM inference optimization (research mini project), AI agent projects, DSA practice</td></tr>
+</table>
 
 ---
 
@@ -239,7 +244,15 @@ Automated **Excel-based insurance rate calculations and processing**.
 
 ## 📚 Currently Learning
 
-🧩 Data Structures & Algorithms &nbsp;•&nbsp; 🤖 LLMs, RAG & AI Agents &nbsp;•&nbsp; 🔗 LangChain & MCP &nbsp;•&nbsp; 🗄️ SQL & Databases &nbsp;•&nbsp; ☁️ System Design
+<div align="center">
+
+![DSA](https://img.shields.io/badge/Data%20Structures%20%26%20Algorithms-24292F?style=for-the-badge&logo=leetcode&logoColor=FFA116)
+![LLMs](https://img.shields.io/badge/LLMs%20%26%20RAG-412991?style=for-the-badge)
+![Agents](https://img.shields.io/badge/LangChain%20%26%20MCP-1C3C3C?style=for-the-badge)
+![SQL](https://img.shields.io/badge/SQL%20%26%20Databases-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+![SysDesign](https://img.shields.io/badge/System%20Design-0A66C2?style=for-the-badge)
+
+</div>
 
 ---
 
@@ -251,6 +264,6 @@ I'm open to **Software Developer / AI-ML internship and entry-level opportunitie
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:58A6FF,100:6A5ACD&height=100&section=footer" width="100%" />
+<img src="assets/footer.svg" width="100%" alt="Building, Learning, Improving" />
 
 </div>
